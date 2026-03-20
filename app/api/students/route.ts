@@ -13,6 +13,7 @@ export const GET = async (req: NextRequest) => {
             where: {
                 name: {
                     contains: name,
+                    mode:'insensitive'
                 },
             }
         }
